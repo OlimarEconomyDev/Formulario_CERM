@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Formulário de Cadastro</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#007bff",
+                        "background-light": "#f8f9fa",
+                        "background-dark": "#1a202c",
+                        "text-light": "#212529",
+                        "text-dark": "#e2e8f0",
+                        "border-light": "#dee2e6",
+                        "border-dark": "#4a5568",
+                        "input-bg-light": "#ffffff",
+                        "input-bg-dark": "#2d3748",
+                    },
+                    fontFamily: {
+                        display: ["Roboto", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark">
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8">
+        <header class="mb-8 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <img alt="Logo do Governo Federal" class="h-10"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlpvPdyg4SsKa6zTrYPIpBtCrXoerS25tzia1TQMFtPdb_jedawF7X3muCXbnI4wzmP66Lt2hmuZ38Ss-o25SAYZOruh_QPvpPVxju2l8RDcjqYXyFMlA7mbZuzy19dqaK6o-QNuakBZLp7TIZw99gCNxdaVbzWJe07UVpR8jsufyxurU1FA8OgPjqb_HKT4yB7k9rr7L424mHRgpTljAmQULa6YUMLoNBosmdZ0LQzM25DKY6V5xYy1Df6H6L-y4WwbOCs32cWQ" />
+                <span class="text-xl font-semibold text-text-light dark:text-text-dark">gov.br</span>
+            </div>
+        </header>
+        <main class="bg-white dark:bg-gray-800 p-6 sm:p-8 rounded-lg shadow-md">
+            <h1 class="text-2xl sm:text-3xl font-bold mb-6 text-gray-900 dark:text-white">Formulário de Cadastro</h1>
+            <form>
+                <section class="mb-8">
+                    <h2
+                        class="text-xl font-semibold mb-4 border-b border-border-light dark:border-border-dark pb-2 text-gray-800 dark:text-gray-100">
+                        Identificação e Contato</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300"
+                                for="cnpj">CNPJ</label>
+                            <input
+                                class="mt-1 block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                id="cnpj" name="cnpj" type="text" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300"
+                                for="nome">Nome/Titular</label>
+                            <input
+                                class="mt-1 block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                id="nome" name="nome" type="text" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300"
+                                for="cep">CEP</label>
+                            <input
+                                class="mt-1 block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                id="cep" name="cep" type="text" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300"
+                                for="logradouro">Logradouro</label>
+                            <input
+                                class="mt-1 block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                id="logradouro" name="logradouro" type="text" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300"
+                                for="complemento">Complemento ou referência <span
+                                    class="text-gray-500 dark:text-gray-400">(Opcional)</span></label>
+                            <input
+                                class="mt-1 block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                id="complemento" name="complemento" type="text" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300" for="ie">Inscrição
+                                Estadual <span class="text-gray-500 dark:text-gray-400">(Opcional)</span></label>
+                            <input
+                                class="mt-1 block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                id="ie" name="ie" type="text" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300"
+                                for="telefone1">Telefone 1</label>
+                            <input
+                                class="mt-1 block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                id="telefone1" name="telefone1" type="tel" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300"
+                                for="telefone2">Telefone 2 <span
+                                    class="text-gray-500 dark:text-gray-400">(Opcional)</span></label>
+                            <input
+                                class="mt-1 block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                id="telefone2" name="telefone2" type="tel" />
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300"
+                                for="email1">E-mail 1</label>
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mb-1">Informe um email preferencial para
+                                contato.</p>
+                            <input
+                                class="mt-1 block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                id="email1" name="email1" type="email" />
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300"
+                                for="email2">E-mail 2 <span
+                                    class="text-gray-500 dark:text-gray-400">(Opcional)</span></label>
+                            <input
+                                class="mt-1 block w-full rounded-md border-border-light dark:border-border-dark shadow-sm focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                id="email2" name="email2" type="email" />
+                        </div>
+                    </div>
+                </section>
+                <section class="mb-8">
+                    <h2
+                        class="text-xl font-semibold mb-4 border-b border-border-light dark:border-border-dark pb-2 text-gray-800 dark:text-gray-100">
+                        Certificações e Autorizações</h2>
+                    <div class="space-y-4">
+                        <fieldset>
+                            <legend class="text-base font-medium text-gray-900 dark:text-gray-100">Você possui
+                                certificação do processo Kimberley?</legend>
+                            <div class="mt-2 space-x-4">
+                                <label class="inline-flex items-center">
+                                    <input
+                                        class="form-radio h-4 w-4 text-primary focus:ring-primary border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-700"
+                                        name="kimberley" type="radio" value="sim" />
+                                    <span class="ml-2 text-sm text-gray-700 dark:text-gray-300">Sim</span>
+                                </label>
+                                <label class="inline-flex items-center">
+                                    <input
+                                        class="form-radio h-4 w-4 text-primary focus:ring-primary border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-700"
+                                        name="kimberley" type="radio" value="nao" />
+                                    <span class="ml-2 text-sm text-gray-700 dark:text-gray-300">Não</span>
+                                </label>
+                            </div>
+                        </fieldset>
+                        <fieldset>
+                            <legend class="text-base font-medium text-gray-900 dark:text-gray-100">Você possui
+                                autorização de manipulação de explosivos?</legend>
+                            <div class="mt-2 space-x-4">
+                                <label class="inline-flex items-center">
+                                    <input
+                                        class="form-radio h-4 w-4 text-primary focus:ring-primary border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-700"
+                                        name="explosivos" type="radio" value="sim" />
+                                    <span class="ml-2 text-sm text-gray-700 dark:text-gray-300">Sim</span>
+                                </label>
+                                <label class="inline-flex items-center">
+                                    <input
+                                        class="form-radio h-4 w-4 text-primary focus:ring-primary border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-700"
+                                        name="explosivos" type="radio" value="nao" />
+                                    <span class="ml-2 text-sm text-gray-700 dark:text-gray-300">Não</span>
+                                </label>
+                            </div>
+                        </fieldset>
+                    </div>
+                </section>
+                <section class="mb-8">
+                    <h2
+                        class="text-xl font-semibold mb-4 border-b border-border-light dark:border-border-dark pb-2 text-gray-800 dark:text-gray-100">
+                        Títulos Minerários (ANM)</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 dark:text-gray-300"
+                                for="titulo-minerario">Informe os Número(s) do(s) título(s)</label>
+                            <div class="mt-1 flex rounded-md shadow-sm">
+                                <input
+                                    class="flex-1 block w-full min-w-0 rounded-none rounded-l-md border-border-light dark:border-border-dark focus:ring-primary focus:border-primary bg-input-bg-light dark:bg-input-bg-dark text-text-light dark:text-text-dark"
+                                    id="titulo-minerario" name="titulo-minerario" type="text" />
+                                <button
+                                    class="inline-flex items-center px-4 py-2 border border-l-0 border-border-light dark:border-border-dark rounded-r-md bg-gray-50 dark:bg-gray-600 text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-500 focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary"
+                                    type="button">
+                                    <span class="material-icons text-lg">add</span>
+                                    <span class="hidden sm:inline ml-2">Adicionar</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="space-y-2" id="titulos-adicionados">
+                        </div>
+                    </div>
+                </section>
+                <div class="flex justify-end pt-4">
+                    <button
+                        class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-primary hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:focus:ring-offset-gray-800"
+                        type="submit">
+                        Enviar Cadastro
+                    </button>
+                </div>
+            </form>
+        </main>
+    </div>
+
+</body>
+
+</html>
